@@ -1,12 +1,12 @@
-Rail bundle report  2026-11-23T10:51:09+00:00
-Output size: 2460 KB
+Rail bundle report  2026-11-30T11:38:47+00:00
+Output size: 2466 KB
 
 Source ch: Basler Verkehrsbetriebe, Schweizerische Bundesbahnen SBB, THURBO, BLS AG (bls), Rhätische Bahn, Baselland Transport, Sihltal-Zürich-Uetliberg-Bahn, Verkehrsbetriebe Zürich INFO+, Aare Seeland mobil (s (feed-0-ch.zip)
 
-Stations: 3005
-Routes:   930
+Stations: 3015
+Routes:   928
 Shapes:   0
-Patterns: 5055 (from 19608 trips)
+Patterns: 5036 (from 19655 trips)
 
 Routes by service type:
   HIGH_SPEED      ch:91-1A-j26-1               001A  [short='001A']
@@ -130,7 +130,6 @@ Routes by service type:
   REGIONAL        ch:91-1-O-j26-1              R1  [short='R1']
   REGIONAL        ch:91-10-D-j26-1             10  [short='10']
   REGIONAL        ch:91-11-G-j26-1             R11  [short='R11']
-  REGIONAL        ch:91-11-K-j26-1             R11  [short='R11']
   REGIONAL        ch:91-11-N-j26-1             R11  [short='R11']
   REGIONAL        ch:91-12-I-j26-1             R12  [short='R12']
   REGIONAL        ch:91-12-M-j26-1             R12  [short='R12']
@@ -671,7 +670,6 @@ Routes by service type:
   REGIONAL_EXPRESS ch:91-6-N-j26-1              RE6  [short='RE6']
   REGIONAL_EXPRESS ch:91-6-V-j26-1              RE6  [short='RE6']
   REGIONAL_EXPRESS ch:91-6-W-j26-1              RE6  [short='RE6']
-  REGIONAL_EXPRESS ch:91-6-X-j26-1              RE6  [short='RE6']
   REGIONAL_EXPRESS ch:91-65-C-j26-1             IR65  [short='IR65']
   REGIONAL_EXPRESS ch:91-65-j26-1               IR65  [short='IR65']
   REGIONAL_EXPRESS ch:91-66-A-j26-1             IR66  [short='IR66']
@@ -941,19 +939,19 @@ Routes by service type:
   SUBURBAN        ch:91-V-Y-j26-1              SN  [short='SN']
 
 Patterns / departures by service:
-  HIGH_SPEED        237 patterns     343 departures
-  INTERCITY         166 patterns     470 departures
+  HIGH_SPEED        235 patterns     355 departures
+  INTERCITY         165 patterns     472 departures
   NIGHT               6 patterns       8 departures
-  REGIONAL         2839 patterns    7597 departures
-  REGIONAL_EXPRESS   633 patterns    2281 departures
-  SUBURBAN         1174 patterns    8901 departures
+  REGIONAL         2834 patterns    7616 departures
+  REGIONAL_EXPRESS   638 patterns    2289 departures
+  SUBURBAN         1158 patterns    8907 departures
 
 Pipeline counters:
-  ch.routes_skipped_not_rail: 4258
-  ch.trips_not_on_service_day: 245462
-  track_legs_routed: 3613
-  track_legs_straight: 4252
-  trips_in: 19608
+  ch.routes_skipped_not_rail: 4256
+  ch.trips_not_on_service_day: 242661
+  track_legs_routed: 3625
+  track_legs_straight: 4279
+  trips_in: 19655
 
 Longest end-to-end pattern per service (sample for checking against timetables):
   HIGH_SPEED      Nancy -> Nice-Ville: 10h17m, 18 stops, dep 12:26 5537

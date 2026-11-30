@@ -1,13 +1,13 @@
-Rail bundle report  2026-11-23T11:11:08+00:00
-Output size: 2096 KB
+Rail bundle report  2026-11-30T11:43:02+00:00
+Output size: 2117 KB
 
 Source es: RENFE OPERADORA (feed-0-es.zip)
 Source escer: Renfe Cercanias (feed-1-escer.zip)
 
-Stations: 1864
-Routes:   890
-Shapes:   132
-Patterns: 2513 (from 5838 trips)
+Stations: 1875
+Routes:   901
+Shapes:   135
+Patterns: 2535 (from 5996 trips)
 
 Routes by service type:
   HIGH_SPEED      es:0321317000AV006           AVE  [short='AVE']
@@ -163,6 +163,8 @@ Routes by service type:
   INTERCITY       es:1160011200GL023           Intercity  [short='Intercity']
   INTERCITY       es:1160017000GL023           Intercity  [short='Intercity']
   INTERCITY       es:1160017000GL026           Intercity  [short='Intercity']
+  INTERCITY       es:1160071801GL023           Intercity  [short='Intercity']
+  INTERCITY       es:1160078400GL023           Intercity  [short='Intercity']
   INTERCITY       es:1320010600GL023           Intercity  [short='Intercity']
   INTERCITY       es:1320011200GL023           Intercity  [short='Intercity']
   INTERCITY       es:1320011200GL026           Intercity  [short='Intercity']
@@ -182,8 +184,10 @@ Routes by service type:
   INTERCITY       es:1700011600GL023           Intercity  [short='Intercity']
   INTERCITY       es:1700011600GL026           Intercity  [short='Intercity']
   INTERCITY       es:1700013200GL023           Intercity  [short='Intercity']
+  INTERCITY       es:1700013200GL026           Intercity  [short='Intercity']
   INTERCITY       es:1700014223GL023           Intercity  [short='Intercity']
   INTERCITY       es:1700014223GL026           Intercity  [short='Intercity']
+  INTERCITY       es:1700015100GL023           Intercity  [short='Intercity']
   INTERCITY       es:1700015100GL026           Intercity  [short='Intercity']
   INTERCITY       es:1700015410GL023           Intercity  [short='Intercity']
   INTERCITY       es:1700016403GL023           Intercity  [short='Intercity']
@@ -205,6 +209,7 @@ Routes by service type:
   INTERCITY       es:3010008004GL023           Intercity  [short='Intercity']
   INTERCITY       es:3010010600GL026           Intercity  [short='Intercity']
   INTERCITY       es:3010017000GL023           Intercity  [short='Intercity']
+  INTERCITY       es:3141217000GL026           Intercity  [short='Intercity']
   INTERCITY       es:3760617000GL023           Intercity  [short='Intercity']
   INTERCITY       es:4301960000GL023           Intercity  [short='Intercity']
   INTERCITY       es:4301960000GL026           Intercity  [short='Intercity']
@@ -243,6 +248,7 @@ Routes by service type:
   INTERCITY       es:7180104040GL023           Intercity  [short='Intercity']
   INTERCITY       es:7180108223GL023           Intercity  [short='Intercity']
   INTERCITY       es:7180111511GL023           Intercity  [short='Intercity']
+  INTERCITY       es:7180111600GL023           Intercity  [short='Intercity']
   INTERCITY       es:7180113200GL023           Intercity  [short='Intercity']
   INTERCITY       es:7180115100GL023           Intercity  [short='Intercity']
   INTERCITY       es:7180122100GL023           Intercity  [short='Intercity']
@@ -368,6 +374,7 @@ Routes by service type:
   REGIONAL        es:1510010000VRX             Regional  [short='Regional']
   REGIONAL        es:1510010600VRX             Regional  [short='Regional']
   REGIONAL        es:1510014100VRE             Regional  [short='Regional']
+  REGIONAL        es:1510015211VRX             Regional  [short='Regional']
   REGIONAL        es:1510015410VRR             Regional  [short='Regional']
   REGIONAL        es:1510015410VRX             Regional  [short='Regional']
   REGIONAL        es:1510020200VRE             Regional  [short='Regional']
@@ -383,6 +390,7 @@ Routes by service type:
   REGIONAL        es:1700008004AV008           AVANT  [short='AVANT']
   REGIONAL        es:1700010400VRR             Regional  [short='Regional']
   REGIONAL        es:1700010600AV008           AVANT  [short='AVANT']
+  REGIONAL        es:1700031412GL026           CHARTER  [short='CHARTER']
   REGIONAL        es:1700035400VRX             Regional  [short='Regional']
   REGIONAL        es:1700037200VRX             Regional  [short='Regional']
   REGIONAL        es:1700037300VRX             Regional  [short='Regional']
@@ -461,7 +469,6 @@ Routes by service type:
   REGIONAL        es:3720065000VRE             Regional  [short='Regional']
   REGIONAL        es:3730017000VRX             Regional  [short='Regional']
   REGIONAL        es:3730018000AV008           AVANT  [short='AVANT']
-  REGIONAL        es:3730037200AV008           AVANT  [short='AVANT']
   REGIONAL        es:3730060000AV008           AVANT  [short='AVANT']
   REGIONAL        es:3731137606VRE             Regional  [short='Regional']
   REGIONAL        es:3740637606VRR             Regional  [short='Regional']
@@ -742,6 +749,7 @@ Routes by service type:
   REGIONAL        escer:51T0164R15             Mora la Nova                            -  [short='R15']
   REGIONAL        escer:51T0175R13             La Plana-Picamoixons                    -Sant Vicenc de Calders  [short='R13']
   REGIONAL        escer:51T0176R13             Sant Vicenc de Calders                  -La Plana-Picamoixons  [short='R13']
+  REGIONAL        escer:51T0185R4              Barcelona-Fabra i Puig                  -Cornellà  [short='R4']
   SUBURBAN        escer:10T0001C1              Principe Pio                            -Aeropuerto-T4  [short='C1']
   SUBURBAN        escer:10T0002C1              Aeropuerto-T4                           -Principe Pio  [short='C1']
   SUBURBAN        escer:10T0003C10             Villalba                                -Aeropuerto-T4  [short='C10']
@@ -758,13 +766,11 @@ Routes by service type:
   SUBURBAN        escer:10T0016C4b             Parla                                   -Colmenar Viejo  [short='C4b']
   SUBURBAN        escer:10T0017C5              Mostoles el Soto                        -Humanes  [short='C5']
   SUBURBAN        escer:10T0018C5              Humanes                                 -Mostoles el Soto  [short='C5']
-  SUBURBAN        escer:10T0025C9              Cercedilla                              -Cotos  [short='C9']
-  SUBURBAN        escer:10T0026C9              Cotos                                   -Cercedilla  [short='C9']
   SUBURBAN        escer:10T0027C8a             Atocha                                  -El Escorial  [short='C8a']
   SUBURBAN        escer:10T0035C5              -Fuenlabrada  [short='C5']
-  SUBURBAN        escer:10T0037C2              Alcala de Henares                       -Nuevos Ministerios  [short='C2']
   SUBURBAN        escer:10T0047C5              Atocha                                  -Fuenlabrada  [short='C5']
   SUBURBAN        escer:10T0048C5              Fuenlabrada                             -Atocha  [short='C5']
+  SUBURBAN        escer:10T0050C2              Atocha                                  -Guadalajara  [short='C2']
   SUBURBAN        escer:10T0051C7              Principe Pio                            -Chamartín - Clara Campoamor  [short='C7']
   SUBURBAN        escer:10T0052C7              Chamartín - Clara Campoamor             -Principe Pio  [short='C7']
   SUBURBAN        escer:10T0053C7              Principe Pio                            -Atocha  [short='C7']
@@ -803,6 +809,8 @@ Routes by service type:
   SUBURBAN        escer:20T0026C6              El Berrón                               -Nava  [short='C6']
   SUBURBAN        escer:20T0027C8              Figareo                                 -Morea/Moreda  [short='C8']
   SUBURBAN        escer:20T0028C8              Morea/Moreda                            -Figareo  [short='C8']
+  SUBURBAN        escer:20T0103C7              -  [short='C7']
+  SUBURBAN        escer:20T0104C7              -  [short='C7']
   SUBURBAN        escer:20T0105C5a             Gijon (Sanz Crespo)                     -Oviedo  [short='C5a']
   SUBURBAN        escer:20T0106C5a             Oviedo                                  -Gijon (Sanz Crespo)  [short='C5a']
   SUBURBAN        escer:20T0109C6              El Berrón                               -L'infiestu Apd  [short='C6']
@@ -848,10 +856,9 @@ Routes by service type:
   SUBURBAN        escer:40T0020C5              Caudiel                                 -Valencia Nord  [short='C5']
   SUBURBAN        escer:40T0021C6              Valencia Nord                           -Castello de la Plana  [short='C6']
   SUBURBAN        escer:40T0022C6              Castello de la Plana                    -Valencia Nord  [short='C6']
-  SUBURBAN        escer:40T0025C3              Buñol                                   -Valencia - Sant Isidre  [short='C3']
-  SUBURBAN        escer:40T0026C3              Valencia - Sant Isidre                  -Buñol  [short='C3']
   SUBURBAN        escer:40T0029C2              Benifaio - Almussafes                   -Xativa  [short='C2']
   SUBURBAN        escer:40T0030C2              Xativa                                  -Benifaio - Almussafes  [short='C2']
+  SUBURBAN        escer:40T0031C5              -  [short='C5']
   SUBURBAN        escer:40T0043C3              Valencia Nord                           -Buñol  [short='C3']
   SUBURBAN        escer:40T0044C3              Buñol                                   -Valencia Nord  [short='C3']
   SUBURBAN        escer:40T0045C3              Valencia - F.S.L.                       -Buñol  [short='C3']
@@ -885,6 +892,7 @@ Routes by service type:
   SUBURBAN        escer:60T0018C5              Karranza                                -Aranguren  [short='C5']
   SUBURBAN        escer:60T0019C5              -Bilbao La Concordia  [short='C5']
   SUBURBAN        escer:60T0020C5              Bilbao La Concordia                     -  [short='C5']
+  SUBURBAN        escer:60T0025C5              -  [short='C5']
   SUBURBAN        escer:61T0001C1              Irun                                    -Brincola  [short='C1']
   SUBURBAN        escer:61T0002C1              Brincola                                -Irun  [short='C1']
   SUBURBAN        escer:61T0003C1              Lezo-Renteria                           -Beasain  [short='C1']
@@ -896,27 +904,30 @@ Routes by service type:
   SUBURBAN        escer:62T0004C2              Cabezón De La Sal                       -Santander  [short='C2']
   SUBURBAN        escer:62T0005C3              Santander                               -Liérganes  [short='C3']
   SUBURBAN        escer:62T0006C3              Liérganes                               -Santander  [short='C3']
+  SUBURBAN        escer:62T0011C3              -  [short='C3']
+  SUBURBAN        escer:62T0037C3              Astillero                               -Santander  [short='C3']
+  SUBURBAN        escer:62T0038C3              Santander                               -Astillero  [short='C3']
   SUBURBAN        escer:70T0001C1              Casetas                                 -Miraflores  [short='C1']
   SUBURBAN        escer:70T0002C1              Miraflores                              -Casetas  [short='C1']
   SUBURBAN        escer:70T0005C1              Zaragoza Delicias                       -  [short='C1']
   SUBURBAN        escer:70T0006C1              -Zaragoza Delicias  [short='C1']
 
 Patterns / departures by service:
-  HIGH_SPEED        249 patterns     309 departures
+  HIGH_SPEED        247 patterns     307 departures
   INTERCITY         145 patterns     147 departures
-  REGIONAL         1130 patterns    2015 departures
-  SUBURBAN          989 patterns    3352 departures
+  REGIONAL         1137 patterns    2099 departures
+  SUBURBAN         1006 patterns    3428 departures
 
 Pipeline counters:
-  es.trips_not_on_service_day: 4848
-  escer.routes_skipped_not_rail: 54
-  escer.trips_not_on_service_day: 111800
-  shape_points_in: 111695
-  shape_points_out: 22115
-  track_legs_routed: 2269
-  track_legs_straight: 405
-  trips_in: 5838
-  trips_skipped_too_short: 8
+  es.trips_not_on_service_day: 5184
+  escer.routes_skipped_not_rail: 55
+  escer.trips_not_on_service_day: 114367
+  shape_points_in: 112708
+  shape_points_out: 22441
+  track_legs_routed: 2270
+  track_legs_straight: 404
+  trips_in: 5996
+  trips_skipped_too_short: 11
 
 Longest end-to-end pattern per service (sample for checking against timetables):
   HIGH_SPEED      Madrid-Puerta de Atocha-Almudena Grandes -> Marseille St Charles: 8h42m, 14 stops, dep 12:50 09725
