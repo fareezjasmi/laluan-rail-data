@@ -1,12 +1,12 @@
-Rail bundle report  2026-11-30T11:38:47+00:00
+Rail bundle report  2026-12-07T11:59:36+00:00
 Output size: 2466 KB
 
 Source ch: Basler Verkehrsbetriebe, Schweizerische Bundesbahnen SBB, THURBO, BLS AG (bls), Rhätische Bahn, Baselland Transport, Sihltal-Zürich-Uetliberg-Bahn, Verkehrsbetriebe Zürich INFO+, Aare Seeland mobil (s (feed-0-ch.zip)
 
-Stations: 3015
+Stations: 3014
 Routes:   928
 Shapes:   0
-Patterns: 5036 (from 19655 trips)
+Patterns: 5038 (from 19658 trips)
 
 Routes by service type:
   HIGH_SPEED      ch:91-1A-j26-1               001A  [short='001A']
@@ -942,16 +942,16 @@ Patterns / departures by service:
   HIGH_SPEED        235 patterns     355 departures
   INTERCITY         165 patterns     472 departures
   NIGHT               6 patterns       8 departures
-  REGIONAL         2834 patterns    7616 departures
+  REGIONAL         2836 patterns    7619 departures
   REGIONAL_EXPRESS   638 patterns    2289 departures
   SUBURBAN         1158 patterns    8907 departures
 
 Pipeline counters:
   ch.routes_skipped_not_rail: 4256
-  ch.trips_not_on_service_day: 242661
+  ch.trips_not_on_service_day: 237370
   track_legs_routed: 3625
-  track_legs_straight: 4279
-  trips_in: 19655
+  track_legs_straight: 4277
+  trips_in: 19658
 
 Longest end-to-end pattern per service (sample for checking against timetables):
   HIGH_SPEED      Nancy -> Nice-Ville: 10h17m, 18 stops, dep 12:26 5537

@@ -1,13 +1,13 @@
-Rail bundle report  2026-11-30T11:43:02+00:00
-Output size: 2117 KB
+Rail bundle report  2026-12-07T11:40:25+00:00
+Output size: 1528 KB
 
 Source es: RENFE OPERADORA (feed-0-es.zip)
 Source escer: Renfe Cercanias (feed-1-escer.zip)
 
-Stations: 1875
-Routes:   901
-Shapes:   135
-Patterns: 2535 (from 5996 trips)
+Stations: 1872
+Routes:   911
+Shapes:   133
+Patterns: 2527 (from 5969 trips)
 
 Routes by service type:
   HIGH_SPEED      es:0321317000AV006           AVE  [short='AVE']
@@ -209,7 +209,6 @@ Routes by service type:
   INTERCITY       es:3010008004GL023           Intercity  [short='Intercity']
   INTERCITY       es:3010010600GL026           Intercity  [short='Intercity']
   INTERCITY       es:3010017000GL023           Intercity  [short='Intercity']
-  INTERCITY       es:3141217000GL026           Intercity  [short='Intercity']
   INTERCITY       es:3760617000GL023           Intercity  [short='Intercity']
   INTERCITY       es:4301960000GL023           Intercity  [short='Intercity']
   INTERCITY       es:4301960000GL026           Intercity  [short='Intercity']
@@ -298,7 +297,9 @@ Routes by service type:
   REGIONAL        es:0500051003AV008           AVANT  [short='AVANT']
   REGIONAL        es:0500054413AV008           AVANT  [short='AVANT']
   REGIONAL        es:0500056312VRX             Regional  [short='Regional']
+  REGIONAL        es:0513921010VRFV            Regional  [short='Regional']
   REGIONAL        es:0519321010VRFV            Regional  [short='Regional']
+  REGIONAL        es:0545105497VRFV            Regional  [short='Regional']
   REGIONAL        es:0545105778VRFV            Regional  [short='Regional']
   REGIONAL        es:0545114223VRFV            Regional  [short='Regional']
   REGIONAL        es:0557115211VRFV            Regional  [short='Regional']
@@ -367,6 +368,7 @@ Routes by service type:
   REGIONAL        es:1410015100VRE             Regional  [short='Regional']
   REGIONAL        es:1410030110VRX             Regional  [short='Regional']
   REGIONAL        es:1422305451VRFV            Regional  [short='Regional']
+  REGIONAL        es:1422305687VRFV            Regional  [short='Regional']
   REGIONAL        es:1422310600VRE             Regional  [short='Regional']
   REGIONAL        es:1422310600VRX             Regional  [short='Regional']
   REGIONAL        es:1422315211VRFV            Regional  [short='Regional']
@@ -390,7 +392,6 @@ Routes by service type:
   REGIONAL        es:1700008004AV008           AVANT  [short='AVANT']
   REGIONAL        es:1700010400VRR             Regional  [short='Regional']
   REGIONAL        es:1700010600AV008           AVANT  [short='AVANT']
-  REGIONAL        es:1700031412GL026           CHARTER  [short='CHARTER']
   REGIONAL        es:1700035400VRX             Regional  [short='Regional']
   REGIONAL        es:1700037200VRX             Regional  [short='Regional']
   REGIONAL        es:1700037300VRX             Regional  [short='Regional']
@@ -529,16 +530,24 @@ Routes by service type:
   REGIONAL        es:5100343019VRX             Regional  [short='Regional']
   REGIONAL        es:5100350500AV008           AVANT  [short='AVANT']
   REGIONAL        es:5100351405VRX             Regional  [short='Regional']
+  REGIONAL        es:5100354400VRX             Regional  [short='Regional']
+  REGIONAL        es:5100354403VRX             Regional  [short='Regional']
   REGIONAL        es:5100354413AV008           AVANT  [short='AVANT']
   REGIONAL        es:5100354413VRX             Regional  [short='Regional']
   REGIONAL        es:5140503100VRX             Regional  [short='Regional']
   REGIONAL        es:5140550500VRX             Regional  [short='Regional']
   REGIONAL        es:5140551003VRX             Regional  [short='Regional']
+  REGIONAL        es:5440051003VRX             Regional  [short='Regional']
+  REGIONAL        es:5440054413VRX             Regional  [short='Regional']
+  REGIONAL        es:5440351003VRX             Regional  [short='Regional']
   REGIONAL        es:5440354413VRN             Regional  [short='Regional']
+  REGIONAL        es:5440354413VRX             Regional  [short='Regional']
   REGIONAL        es:5441305000AV008           AVANT  [short='AVANT']
   REGIONAL        es:5441351003AV008           AVANT  [short='AVANT']
   REGIONAL        es:5441351003VRX             Regional  [short='Regional']
+  REGIONAL        es:5441354400VRX             Regional  [short='Regional']
   REGIONAL        es:5441354403VRN             Regional  [short='Regional']
+  REGIONAL        es:5441354403VRX             Regional  [short='Regional']
   REGIONAL        es:5502002030VRX             Regional  [short='Regional']
   REGIONAL        es:5631205000VRX             Regional  [short='Regional']
   REGIONAL        es:5631250300VRX             Regional  [short='Regional']
@@ -692,8 +701,6 @@ Routes by service type:
   REGIONAL        escer:51T0004R2N             Maçanet-Massanes                        -Aeroport  [short='R2N']
   REGIONAL        escer:51T0007R2S             Sant Vicenc de Calders                  -Barcelona-Estació de França  [short='R2S']
   REGIONAL        escer:51T0008R2S             Barcelona-Estació de França             -Sant Vicenc de Calders  [short='R2S']
-  REGIONAL        escer:51T0011R2S             Sant Vicenc de Calders                  -Barcelona-Estació de França  [short='R2S']
-  REGIONAL        escer:51T0012R2S             Barcelona-Estació de França             -Sant Vicenc de Calders  [short='R2S']
   REGIONAL        escer:51T0013R2              Sant Vicenc de Calders                  -Maçanet-Massanes  [short='R2']
   REGIONAL        escer:51T0014R2              Maçanet-Massanes                        -Sant Vicenc de Calders  [short='R2']
   REGIONAL        escer:51T0015R3              L'Hospitalet de Llobregat               -Puigcerdà  [short='R3']
@@ -721,6 +728,7 @@ Routes by service type:
   REGIONAL        escer:51T0093R11             Figueres                                -Barcelona-Sants  [short='R11']
   REGIONAL        escer:51T0094R11             Barcelona-Sants                         -Figueres  [short='R11']
   REGIONAL        escer:51T0095R2              El Prat de Llobregat                    -Barcelona-Sant Andreu  [short='R2']
+  REGIONAL        escer:51T0096R2              Barcelona-Sant Andreu                   -El Prat de Llobregat  [short='R2']
   REGIONAL        escer:51T0097R15             Riba-roja d'Ebre                        -Caspe  [short='R15']
   REGIONAL        escer:51T0098R15             Caspe                                   -Riba-roja d'Ebre  [short='R15']
   REGIONAL        escer:51T0099RL3             Lleida                                  -Cervera  [short='RL3']
@@ -750,6 +758,8 @@ Routes by service type:
   REGIONAL        escer:51T0175R13             La Plana-Picamoixons                    -Sant Vicenc de Calders  [short='R13']
   REGIONAL        escer:51T0176R13             Sant Vicenc de Calders                  -La Plana-Picamoixons  [short='R13']
   REGIONAL        escer:51T0185R4              Barcelona-Fabra i Puig                  -Cornellà  [short='R4']
+  REGIONAL        escer:51T0187R15             Flix                                    -Barcelona-Estació de França  [short='R15']
+  REGIONAL        escer:51T0188R15             Barcelona-Estació de França             -Flix  [short='R15']
   SUBURBAN        escer:10T0001C1              Principe Pio                            -Aeropuerto-T4  [short='C1']
   SUBURBAN        escer:10T0002C1              Aeropuerto-T4                           -Principe Pio  [short='C1']
   SUBURBAN        escer:10T0003C10             Villalba                                -Aeropuerto-T4  [short='C10']
@@ -767,7 +777,6 @@ Routes by service type:
   SUBURBAN        escer:10T0017C5              Mostoles el Soto                        -Humanes  [short='C5']
   SUBURBAN        escer:10T0018C5              Humanes                                 -Mostoles el Soto  [short='C5']
   SUBURBAN        escer:10T0027C8a             Atocha                                  -El Escorial  [short='C8a']
-  SUBURBAN        escer:10T0035C5              -Fuenlabrada  [short='C5']
   SUBURBAN        escer:10T0047C5              Atocha                                  -Fuenlabrada  [short='C5']
   SUBURBAN        escer:10T0048C5              Fuenlabrada                             -Atocha  [short='C5']
   SUBURBAN        escer:10T0050C2              Atocha                                  -Guadalajara  [short='C2']
@@ -895,9 +904,10 @@ Routes by service type:
   SUBURBAN        escer:60T0025C5              -  [short='C5']
   SUBURBAN        escer:61T0001C1              Irun                                    -Brincola  [short='C1']
   SUBURBAN        escer:61T0002C1              Brincola                                -Irun  [short='C1']
-  SUBURBAN        escer:61T0003C1              Lezo-Renteria                           -Beasain  [short='C1']
   SUBURBAN        escer:61T0005C1              -Donostia-San Sebastian  [short='C1']
   SUBURBAN        escer:61T0006C1              Donostia-San Sebastian                  -  [short='C1']
+  SUBURBAN        escer:61T0007C1              Zumarraga                               -Hernani  [short='C1']
+  SUBURBAN        escer:61T0008C1              Hernani                                 -Zumarraga  [short='C1']
   SUBURBAN        escer:62T0001C1              Santander                               -Reinosa  [short='C1']
   SUBURBAN        escer:62T0002C1              Reinosa                                 -Santander  [short='C1']
   SUBURBAN        escer:62T0003C2              Santander                               -Cabezón De La Sal  [short='C2']
@@ -915,19 +925,17 @@ Routes by service type:
 Patterns / departures by service:
   HIGH_SPEED        247 patterns     307 departures
   INTERCITY         145 patterns     147 departures
-  REGIONAL         1137 patterns    2099 departures
-  SUBURBAN         1006 patterns    3428 departures
+  REGIONAL         1127 patterns    2133 departures
+  SUBURBAN         1008 patterns    3367 departures
 
 Pipeline counters:
-  es.trips_not_on_service_day: 5184
-  escer.routes_skipped_not_rail: 55
-  escer.trips_not_on_service_day: 114367
-  shape_points_in: 112708
-  shape_points_out: 22441
-  track_legs_routed: 2270
-  track_legs_straight: 404
-  trips_in: 5996
-  trips_skipped_too_short: 11
+  es.trips_not_on_service_day: 5493
+  escer.routes_skipped_not_rail: 53
+  escer.trips_not_on_service_day: 112043
+  shape_points_in: 112440
+  shape_points_out: 22355
+  trips_in: 5969
+  trips_skipped_too_short: 10
 
 Longest end-to-end pattern per service (sample for checking against timetables):
   HIGH_SPEED      Madrid-Puerta de Atocha-Almudena Grandes -> Marseille St Charles: 8h42m, 14 stops, dep 12:50 09725

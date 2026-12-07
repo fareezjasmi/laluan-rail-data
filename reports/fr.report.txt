@@ -1,12 +1,12 @@
-Rail bundle report  2026-11-30T11:44:07+00:00
-Output size: 4649 KB
+Rail bundle report  2026-12-07T12:24:43+00:00
+Output size: 4661 KB
 
 Source fr: CFF, SNCF VOYAGEURS, SNCF Voyageurs SA, SNCF Voyageurs EA, SNCF Voyageurs LO, TMR SA, SNCF Voyageurs BO, OCEdefault (feed-0-fr.zip)
 
-Stations: 2758
+Stations: 2751
 Routes:   601
 Shapes:   0
-Patterns: 9818 (from 9818 trips)
+Patterns: 9781 (from 9781 trips)
 
 Routes by service type:
   HIGH_SPEED      fr:FR:Line::58c0c9b7-3765-46af-85a3-f193f3030e9b: Est - Nantes TGV  [short='061A']
@@ -352,6 +352,7 @@ Routes by service type:
   REGIONAL        fr:FR:Line::90CD8D71-6EAE-4A77-9922-7CD0EA4F796B: Rennes - St-Brieuc  [short='P3']
   REGIONAL        fr:FR:Line::9130E77B-ACA3-48B1-A215-5A91484DA332: Marseille - Aubagne  [short='C5']
   REGIONAL        fr:FR:Line::915D5DDD-48DB-4134-A537-E0AEBFB320C1: Brest - Quimper -  Redon (Vers Nantes)  [short='K12']
+  REGIONAL        fr:FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3: DEAUVILLE-DIVES  [short='P31']
   REGIONAL        fr:FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc: PARIS - MULHOUSE  [short='K4']
   REGIONAL        fr:FR:Line::93676b4d-70bb-42ae-a4ad-fade138a46c4: REIMS - LAON  [short='C76']
   REGIONAL        fr:FR:Line::938DCE7E-3A57-443A-B771-92F6F819E7E3: Lille Flandres - Dunkerque  [short='K70']
@@ -534,6 +535,7 @@ Routes by service type:
   REGIONAL        fr:FR:Line::a5e2106e-65d0-4abe-a726-bea36c38855b: Rouen - Dieppe  [short='K11']
   REGIONAL        fr:FR:Line::a6442ac3-6f55-438e-92b9-bc368cfaff20: St André-le-Gaz - Grenoble - Chambéry  [short='C31']
   REGIONAL        fr:FR:Line::aa649e90-559f-49ea-a45c-422b18b5a5be: Tours-Blois-Orléans (omnibus)  [short='P166']
+  REGIONAL        fr:FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8: Paris Austerlitz - Cerbère  [short='556C']
   REGIONAL        fr:FR:Line::ac845a4d-e111-4511-bad2-14c177ba4686: Orléans - Châteauroux - Saint-Sébastien  [short='P104']
   REGIONAL        fr:FR:Line::af6897db-26a3-4979-beae-ad811a22d3cd: 55. Pau - Oloron - Bedous  [short='L55']
   REGIONAL        fr:FR:Line::af758ed4-13bf-488a-bc6a-246ad17d499e: Metz - Bar-Le-Duc - Epernay  [short='P55']
@@ -604,28 +606,26 @@ Routes by service type:
   REGIONAL        fr:OCESN-87611152-87611236   -  [short='INCONNU']
   REGIONAL        fr:OCESN-87611483-87547000   -  [short='INCONNU']
   REGIONAL        fr:OCESN-87671008-87547000   -  [short='INCONNU']
-  REGIONAL        fr:OCESN-87671008-87671339   -  [short='INCONNU']
   REGIONAL        fr:OCESN-87722025-87141002   -  [short='INCONNU']
-  REGIONAL        fr:OCESN-87765008-87753004   -  [short='INCONNU']
   REGIONAL        fr:OCESN-87781278-87773002   -  [short='INCONNU']
   REGIONAL        fr:OCESN-87785006-87547000   -  [short='INCONNU']
   SUBURBAN        fr:FR:Line::249e6652-1578-4d2a-8927-e5f9f5a46fc4: Ligne S99 HDF  [short='S99']
 
 Patterns / departures by service:
-  HIGH_SPEED         10 patterns      10 departures
+  HIGH_SPEED          8 patterns       8 departures
   INTERCITY          82 patterns      82 departures
-  REGIONAL         9726 patterns    9726 departures
+  REGIONAL         9691 patterns    9691 departures
 
 Pipeline counters:
-  fr.routes_skipped_not_rail: 103
-  fr.trips_not_on_service_day: 48692
-  track_legs_routed: 6128
-  track_legs_straight: 1880
-  trips_in: 9818
+  fr.routes_skipped_not_rail: 108
+  fr.trips_not_on_service_day: 48388
+  track_legs_routed: 6039
+  track_legs_straight: 1877
+  trips_in: 9781
 
 Longest end-to-end pattern per service (sample for checking against timetables):
-  HIGH_SPEED      Strasbourg -> Bordeaux Saint-Jean: 6h01m, 11 stops, dep 14:01
-  INTERCITY       Tarbes -> Bordeaux Saint-Jean: 3h26m, 13 stops, dep 16:21
-  REGIONAL        Paris Austerlitz -> Aurillac: 13h15m, 2 stops, dep 18:27
+  HIGH_SPEED      Strasbourg -> Bordeaux Saint-Jean: 6h00m, 11 stops, dep 14:01
+  INTERCITY       Tarbes -> Bordeaux Saint-Jean: 3h15m, 13 stops, dep 16:21
+  REGIONAL        Paris Austerlitz -> Tarbes: 12h07m, 11 stops, dep 21:41
 
 Sample train labels / headsigns (first 25 ETS-family patterns):
